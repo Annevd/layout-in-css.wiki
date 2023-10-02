@@ -15,7 +15,7 @@ Voor elke layout heb ik een (breakdown)schets gemaakt en daarin de grid-lijnen g
 De styling van de layouts heb ik in het <style></style> element gezet in de desbetreffende html file.
 
 # Integreren
-Ik heb bij elke afgemaakte layout een commit uitgevoerd met de naam van de layout en deze vervolgens gepusht naar mijn github.
+Ik heb bij elke afgemaakte layout een commit uitgevoerd met de naam van de layout en deze vervolgens gepusht naar mijn GitHub.
 
 **[basic-layout-1](https://annevd.github.io/layout-in-css/src/basic/basic-layout-1.html)**
 
