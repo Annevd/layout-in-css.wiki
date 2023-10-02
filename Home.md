@@ -12,9 +12,10 @@ Voor elke layout heb ik een (breakdown)schets gemaakt en daarin de grid-lijnen g
 ![IMG-8642](https://github.com/Annevd/layout-in-css/assets/144004647/8259ed8c-4042-4496-8ced-dd15fcd9b01c)
 
 # Bouwen
-
+De styling van de layouts heb ik in het <style></style> element gezet in de desbetreffende html file.
 
 # Integreren
-
+Ik heb bij elke afgemaakte layout een commit uitgevoerd met de naam van de layout en deze vervolgens gepusht naar mijn github.
 
 # Testen
+Ik heb de pagina van mijn layouts online gezet via github pages en deze werkt zoals het hoort.
