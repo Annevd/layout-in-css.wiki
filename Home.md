@@ -145,5 +145,9 @@ Ik heb bij elke afgemaakte layout een commit uitgevoerd met de naam van de layou
 * Met z-index: 1; op header, nav en footer zorg ik ervoor dat ze óver de main overlappen.
 * Met gap: 1rem; maak ik ruimte tussen de elementen.
 
+Als je op de link van mijn GitHub pages klikt wordt je doorgeleid naar de website, daar klik je vervolgens op "the-client-layout-in-css". Als je dan naar beneden scrolt kan je vanuit daar op elke layout klikken om te bekijken wat ik gemaakt heb.
+
+Wat heel goed ging waren de basic-layouts. Zodra ik de eerste layout goed begreep, kon ik heel goed en makkelijk alle 8 andere op dezelfde manier implementeren. De advanced-layouts waren een stuk lastiger. De tweede advanced layout is bijvoorbeeld niet helemaal perfect, omdat het lastig was om de elementen mooi op de pagina neer te zetten.
+
 # Testen
-Ik heb de pagina van mijn layouts online gezet via github pages en deze werkt zoals het hoort.
+Ik heb de pagina van mijn layouts online gezet via GitHub pages en deze werkt zoals het hoort.
