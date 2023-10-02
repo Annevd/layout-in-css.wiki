@@ -16,6 +16,18 @@ De styling van de layouts heb ik in het <style></style> element gezet in de desb
 
 # Integreren
 Ik heb bij elke afgemaakte layout een commit uitgevoerd met de naam van de layout en deze vervolgens gepusht naar mijn github.
+![basic-layout-1](https://github.com/Annevd/layout-in-css/assets/144004647/38006baf-fbf4-4f1f-8838-3438d5916946)
+![basic-layout-2](https://github.com/Annevd/layout-in-css/assets/144004647/ec38fc8a-7504-4896-abfe-78693a686eb3)
+![basic-layout-3](https://github.com/Annevd/layout-in-css/assets/144004647/646ac963-678e-453e-b2f1-c1a890190813)
+![basic-layout-4](https://github.com/Annevd/layout-in-css/assets/144004647/942ae55f-e3b1-42d8-b6a8-64109bfec1b2)
+![basic-layout-5](https://github.com/Annevd/layout-in-css/assets/144004647/1c644706-2a89-4810-8502-c1e7ca6d9c5a)
+![basic-layout-6](https://github.com/Annevd/layout-in-css/assets/144004647/ffd29351-d89e-4cea-b592-f371eaf89e07)
+![basic-layout-7](https://github.com/Annevd/layout-in-css/assets/144004647/9939d776-4bd0-473a-a851-7dd9836af5e4)
+![basic-layout-8](https://github.com/Annevd/layout-in-css/assets/144004647/ad8994e6-e502-4bfd-9690-2620542a35d2)
+![basic-layout-9](https://github.com/Annevd/layout-in-css/assets/144004647/b05aca1c-a97e-49d3-8b7a-cbf72e8cadf6)
+![advanced-layout-1](https://github.com/Annevd/layout-in-css/assets/144004647/bd30f2bc-5ef9-4af2-b146-d465b4de7c44)
+![advanced-layout-2](https://github.com/Annevd/layout-in-css/assets/144004647/8355debb-6b94-40c1-820c-3f928075e746)
+![advanced-layout-3](https://github.com/Annevd/layout-in-css/assets/144004647/500f83c4-5a91-46ee-8d78-945353f86759)
 
 # Testen
 Ik heb de pagina van mijn layouts online gezet via github pages en deze werkt zoals het hoort.
