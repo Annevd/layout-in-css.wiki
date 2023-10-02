@@ -17,6 +17,8 @@ De styling van de layouts heb ik in het <style></style> element gezet in de desb
 # Integreren
 Ik heb bij elke afgemaakte layout een commit uitgevoerd met de naam van de layout en deze vervolgens gepusht naar mijn github.
 
+**[basic-layout-1](https://annevd.github.io/layout-in-css/src/basic/basic-layout-1.html)**
+
 ![basic-layout-1](https://github.com/Annevd/layout-in-css/assets/144004647/38006baf-fbf4-4f1f-8838-3438d5916946)
 
 ![basic-layout-2](https://github.com/Annevd/layout-in-css/assets/144004647/ec38fc8a-7504-4896-abfe-78693a686eb3)
