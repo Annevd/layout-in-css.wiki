@@ -21,6 +21,10 @@ Ik heb bij elke afgemaakte layout een commit uitgevoerd met de naam van de layou
 
 ![basic-layout-1](https://github.com/Annevd/layout-in-css/assets/144004647/38006baf-fbf4-4f1f-8838-3438d5916946)
 
+In de schets heb ik 2 kolommen getekend, maar in de code heb ik er 4 van gemaakt omdat dat handiger was i.v.m de ruimteverdeling van de nav en main.
+Ik heb met grid-template-area aangegeven dat er 4 kolommen moeten zijn en 3 rijen. 
+Met grid-template-columns: 1fr 1fr 1fr 1fr; geef ik aan dat elke kolom 1 fraction van de beschikbare ruimte moet zijn, hierdoor is elke kolom even groot. Met grid-template-rows: 5rem 1fr 5rem; geeft ik de header en de footer een vaste grootte, terwijl de nav en main de overgebleven ruimte bezetten.
+
 ![basic-layout-2](https://github.com/Annevd/layout-in-css/assets/144004647/ec38fc8a-7504-4896-abfe-78693a686eb3)
 ![basic-layout-3](https://github.com/Annevd/layout-in-css/assets/144004647/646ac963-678e-453e-b2f1-c1a890190813)
 ![basic-layout-4](https://github.com/Annevd/layout-in-css/assets/144004647/942ae55f-e3b1-42d8-b6a8-64109bfec1b2)
